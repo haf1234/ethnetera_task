@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Sport Track App</string>
+	<string name="action_add">Dodaj</string>
+	<string name="action_save">Zapisz</string>
+	<string name="action_cancel">Anuluj</string>
+	<string name="label_title">Tytuł</string>
+	<string name="label_location">Miejsce</string>
+	<string name="label_duration_min">Czas trwania (min)</string>
+	<string name="label_duration">Czas trwania</string>
+	<string name="unit_min">min</string>
+	<string name="label_storage">Magazyn</string>
+	<string name="storage_local">Lokalne</string>
+	<string name="storage_remote">Zdalne</string>
+	<string name="label_source">Źródło</string>
+	<string name="no_records">Brak rekordów.</string>
+	<string name="filter_all">Wszystkie</string>
+	<string name="filter_local">Lokalne</string>
+	<string name="filter_remote">Zdalne</string>
+	<string name="screen_add_title">Dodaj rekord sportowy</string>
+	<string name="error_fill_all_fields">Proszę wypełnić wszystkie pola.</string>
+	<string name="error_duration_number">Czas trwania musi być liczbą.</string>
+	<string name="label_sport">Sport</string>
+	<string name="label_intensity">Intensywność</string>
+	<string name="dialog_add_sport_title">Dodaj sport</string>
+	<string name="hint_sport_name">Nazwa sportu</string>
+	<string name="intensity_light">Lekka</string>
+	<string name="intensity_easy">Łatwa</string>
+	<string name="intensity_moderate">Umiarkowana</string>
+	<string name="intensity_hard">Trudna</string>
+	<string name="intensity_very_hard">Bardzo trudna</string>
+	<string name="language_english">English</string>
+	<string name="language_czech">Česky</string>
+	<string name="language_slovak">Slovensky</string>
+	<string name="language_ukrainian">Українська</string>
+	<string name="language_polish">Polski</string>
+	<string name="headline_my_records">Moje rekordy</string>
+
+	<!-- Sports (default list, translatable) -->
+	<string name="sport_running">Bieganie</string>
+	<string name="sport_cycling">Kolarstwo</string>
+	<string name="sport_swimming">Pływanie</string>
+	<string name="sport_football">Piłka nożna</string>
+	<string name="sport_basketball">Koszykówka</string>
+	<string name="sport_tennis">Tenis</string>
+	<string name="sport_gym">Siłownia</string>
+	<string name="sport_yoga">Joga</string>
+	<string name="sport_hiking">Wędrówki</string>
+	<string name="message_saved_success">Zapisano.</string>
+</resources>
+
+

@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
+
+# Android/Studio
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Logs/Temp
+*.log
+*.tmp
+*.temp
+
+# Kotlin/Java artifacts
+*.class
+*.kotlin_module
+
+# Signing/Keystore (do not commit secrets)
+*.jks
+*.keystore
+signing/
+app/signing/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Misc build outputs
+out/
+**/out/
+

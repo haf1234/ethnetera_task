@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Sport Track App</string>
+	<string name="action_add">Přidat</string>
+	<string name="action_save">Uložit</string>
+	<string name="action_cancel">Zrušit</string>
+	<string name="label_title">Název</string>
+	<string name="label_location">Místo</string>
+	<string name="label_duration_min">Délka (min)</string>
+	<string name="label_duration">Délka</string>
+	<string name="unit_min">min</string>
+	<string name="label_storage">Úložiště</string>
+	<string name="storage_local">Lokální</string>
+	<string name="storage_remote">Vzdálené</string>
+	<string name="label_source">Zdroj</string>
+	<string name="no_records">Žádné záznamy.</string>
+	<string name="filter_all">Vše</string>
+	<string name="filter_local">Lokální</string>
+	<string name="filter_remote">Vzdálené</string>
+	<string name="screen_add_title">Přidat sportovní záznam</string>
+	<string name="error_fill_all_fields">Vyplňte prosím všechna pole.</string>
+	<string name="error_duration_number">Délka musí být číslo.</string>
+	<string name="label_sport">Sport</string>
+	<string name="label_intensity">Intenzita</string>
+	<string name="dialog_add_sport_title">Přidat sport</string>
+	<string name="hint_sport_name">Název sportu</string>
+	<string name="intensity_light">Lehká</string>
+	<string name="intensity_easy">Mírná</string>
+	<string name="intensity_moderate">Střední</string>
+	<string name="intensity_hard">Těžká</string>
+	<string name="intensity_very_hard">Velmi těžká</string>
+	<string name="language_english">English</string>
+	<string name="language_czech">Česky</string>
+	<string name="language_slovak">Slovensky</string>
+	<string name="language_ukrainian">Українська</string>
+	<string name="language_polish">Polski</string>
+	<string name="headline_my_records">Moje záznamy</string>
+	<string name="message_saved_success">Uloženo.</string>
+
+	<!-- Sports (default list, translatable) -->
+	<string name="sport_running">Běh</string>
+	<string name="sport_cycling">Cyklistika</string>
+	<string name="sport_swimming">Plavání</string>
+	<string name="sport_football">Fotbal</string>
+	<string name="sport_basketball">Basketbal</string>
+	<string name="sport_tennis">Tenis</string>
+	<string name="sport_gym">Posilovna</string>
+	<string name="sport_yoga">Jóga</string>
+	<string name="sport_hiking">Turistika</string>
+</resources>
+
+

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Sport Track App</string>
+
+	<!-- Common -->
+	<string name="action_add">Add</string>
+	<string name="action_save">Save</string>
+	<string name="action_cancel">Cancel</string>
+	<string name="label_title">Title</string>
+	<string name="label_location">Location</string>
+	<string name="label_duration_min">Duration (min)</string>
+	<string name="label_duration">Duration</string>
+	<string name="unit_min">min</string>
+	<string name="label_storage">Storage</string>
+	<string name="storage_local">Local</string>
+	<string name="storage_remote">Remote</string>
+	<string name="label_source">Source</string>
+	<string name="no_records">No records yet.</string>
+	<string name="filter_all">All</string>
+	<string name="filter_local">Local</string>
+	<string name="filter_remote">Remote</string>
+
+	<!-- Screens -->
+	<string name="screen_add_title">Add Sport Record</string>
+
+	<!-- Errors -->
+	<string name="error_fill_all_fields">Please fill all fields.</string>
+	<string name="error_duration_number">Duration must be a number.</string>
+	<string name="error_save_failed">Failed to save. Please check connection and try again.</string>
+	<string name="confirm_delete_title">Delete record?</string>
+	<string name="confirm_delete_message">Are you sure you want to delete this record?</string>
+	<string name="action_delete">Delete</string>
+	<string name="action_edit">Edit</string>
+	<string name="label_sport">Sport</string>
+	<string name="label_intensity">Intensity</string>
+	<string name="dialog_add_sport_title">Add Sport</string>
+	<string name="hint_sport_name">Sport name</string>
+	<string name="intensity_light">Light</string>
+	<string name="intensity_easy">Easy</string>
+	<string name="intensity_moderate">Moderate</string>
+	<string name="intensity_hard">Hard</string>
+	<string name="intensity_very_hard">Very hard</string>
+	<string name="dialog_error_title">Error</string>
+	<string name="message_saved_success">Saved successfully.</string>
+
+	<!-- Languages -->
+	<string name="language_english">English</string>
+	<string name="language_czech">Česky</string>
+	<string name="language_slovak">Slovensky</string>
+	<string name="language_ukrainian">Українська</string>
+	<string name="language_polish">Polski</string>
+	<string name="headline_my_records">My Records</string>
+
+	<!-- Sports (default list, translatable) -->
+	<string name="sport_running">Running</string>
+	<string name="sport_cycling">Cycling</string>
+	<string name="sport_swimming">Swimming</string>
+	<string name="sport_football">Football</string>
+	<string name="sport_basketball">Basketball</string>
+	<string name="sport_tennis">Tennis</string>
+	<string name="sport_gym">Gym</string>
+	<string name="sport_yoga">Yoga</string>
+	<string name="sport_hiking">Hiking</string>
+</resources>
+
+

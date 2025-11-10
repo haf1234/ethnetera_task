@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "872399183229",
+    "project_id": "sport-tracking-app",
+    "storage_bucket": "sport-tracking-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872399183229:android:d86410dd01baf08ef80014",
+        "android_client_info": {
+          "package_name": "com.sporttrack.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBP4PzvPqM3h0leCBSS076m1-BFDH8n7Lo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

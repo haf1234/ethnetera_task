@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Sport Track App</string>
+	<string name="action_add">Додати</string>
+	<string name="action_save">Зберегти</string>
+	<string name="action_cancel">Скасувати</string>
+	<string name="label_title">Назва</string>
+	<string name="label_location">Місце</string>
+	<string name="label_duration_min">Тривалість (хв)</string>
+	<string name="label_duration">Тривалість</string>
+	<string name="unit_min">хв</string>
+	<string name="label_storage">Сховище</string>
+	<string name="storage_local">Локальне</string>
+	<string name="storage_remote">Віддалене</string>
+	<string name="label_source">Джерело</string>
+	<string name="no_records">Немає записів.</string>
+	<string name="filter_all">Усі</string>
+	<string name="filter_local">Локальні</string>
+	<string name="filter_remote">Віддалені</string>
+	<string name="screen_add_title">Додати спортивний запис</string>
+	<string name="error_fill_all_fields">Будь ласка, заповніть усі поля.</string>
+	<string name="error_duration_number">Тривалість має бути числом.</string>
+	<string name="label_sport">Спорт</string>
+	<string name="label_intensity">Інтенсивність</string>
+	<string name="dialog_add_sport_title">Додати спорт</string>
+	<string name="hint_sport_name">Назва спорту</string>
+	<string name="intensity_light">Легка</string>
+	<string name="intensity_easy">Невисока</string>
+	<string name="intensity_moderate">Середня</string>
+	<string name="intensity_hard">Висока</string>
+	<string name="intensity_very_hard">Дуже висока</string>
+	<string name="language_english">English</string>
+	<string name="language_czech">Česky</string>
+	<string name="language_slovak">Slovensky</string>
+	<string name="language_ukrainian">Українська</string>
+	<string name="language_polish">Polski</string>
+	<string name="headline_my_records">Мої записи</string>
+
+	<!-- Sports (default list, translatable) -->
+	<string name="sport_running">Біг</string>
+	<string name="sport_cycling">Велоспорт</string>
+	<string name="sport_swimming">Плавання</string>
+	<string name="sport_football">Футбол</string>
+	<string name="sport_basketball">Баскетбол</string>
+	<string name="sport_tennis">Теніс</string>
+	<string name="sport_gym">Тренажерний зал</string>
+	<string name="sport_yoga">Йога</string>
+	<string name="sport_hiking">Піший туризм</string>
+	<string name="message_saved_success">Збережено.</string>
+</resources>
+
+
